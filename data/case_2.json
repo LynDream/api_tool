@@ -1,0 +1,11 @@
+{
+    "env": "test2",
+    "order_id": "1766216495129713770",
+    "customer_id": "290004008",
+    "specified_pay_channel": "yeepay",
+    "application": "shangcheng",
+    "pay_type": 1,
+    "period": 1,
+    "cardno": "6217007104361138420",
+    "card_id": "324260381"
+}

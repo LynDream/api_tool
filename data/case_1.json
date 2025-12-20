@@ -1,0 +1,9 @@
+{
+    "env": "test2",
+    "order_id": "1766214811875613882",
+    "customer_id": "290004008",
+    "specified_pay_channel": "tonglian",
+    "application": "shangcheng",
+    "pay_type": 1,
+    "period": 1
+}

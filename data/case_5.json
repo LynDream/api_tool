@@ -1,0 +1,11 @@
+{
+    "env": "test2",
+    "order_id": "1766217139097611717",
+    "customer_id": "290004008",
+    "specified_pay_channel": "jdpay",
+    "application": "shangcheng",
+    "pay_type": 1,
+    "period": 1,
+    "cardno": "6217001203172085840",
+    "card_id": "324260380"
+}

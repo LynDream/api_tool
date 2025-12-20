@@ -366,7 +366,8 @@ if __name__ == "__main__":
 
     service = RepaymentService()
     projectPath = os.path.dirname(os.path.dirname(__file__))
-    caseDirPath = os.path.join(projectPath, 'jzsk/data')
+    caseDirPath = os.path.join(projectPath, 'api_tool/data')
+    print(caseDirPath)
     caseName = 'case_1'
     aInput = {
         'caseNo': 'case_',
